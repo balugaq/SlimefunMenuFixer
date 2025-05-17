@@ -1,0 +1,8 @@
+name: SlimefunMenuFixer
+author: balugaq
+main: com.balugaq.smf.SlimefunMenuFixer
+website: https://github.com/balugaq/SlimefunMenuFixer
+version: ${project.version}
+api-version: 1.20
+depend:
+  - Slimefun
